@@ -87,3 +87,7 @@ Um setor tem déficit verde quando está entre os 25% mais quentes, tem arboriza
 - O índice de arborização conta árvores nas ruas. Parques e quintais ficam de fora.
 - Treze setores sem dado de renda ou domicílio foram descartados do modelo.
 - São correlações de um único ano. Nada aqui prova causa.
+
+## Licença
+
+O código está sob a [licença MIT](LICENSE). Ela não cobre os dados: os do IBGE, do MapBiomas e do Landsat (USGS), inclusive o CSV derivado em `data/`, seguem as licenças e os termos de cada fonte.

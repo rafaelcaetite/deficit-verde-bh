@@ -10,7 +10,7 @@ Começou como projeto final individual da disciplina de Inteligência Artificial
 
 - Quanto maior a renda do setor, mais árvores nas ruas (Spearman de 0,73). O índice médio vai de 0,22 no quartil mais pobre a 0,79 no mais rico.
 - A temperatura quase não acompanha a renda (-0,17). O quartil mais rico é o mais fresco, mas o mais pobre vem logo depois.
-- Por isso o déficit verde, que exige calor e pouca árvore ao mesmo tempo, é raro só no quartil mais rico: 2,3% dos setores, contra 16% a 22% nos outros três.
+- Por isso o déficit verde, que exige calor e pouca árvore ao mesmo tempo, é raro só no quartil mais rico: 2,3% dos setores, contra 16% a 23% nos outros três.
 - A arborização é concentrada no espaço (I de Moran de 0,67, p = 0,001).
 
 ![Mapa dos agrupamentos de arborização](figuras/mapa_arborizacao.png)
